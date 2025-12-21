@@ -1,15 +1,23 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #ededed;
+  --foreground: #0e0e0e;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+[data-theme="dark"]{
+  --background: #0e0e0e;
+  --foreground: #ededed;
+  button{
+    --button-primary-hover: #1a73e8;
+    --button-secondary-hover: #3c4043;
   }
 }
-
+button{
+  --button-primary-hover: red;
+  color: var(--foreground);
+}
+button:hover{
+  background-color: var(--button-primary-hover);
+}
 html,
 body {
   max-width: 100vw;
