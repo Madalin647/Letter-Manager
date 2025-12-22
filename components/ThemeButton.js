@@ -6,8 +6,8 @@ const ThemeToggle = () => {
   const { theme, toggleTheme } = useContext(ThemeContext);
 
   return (
-    <button onClick={toggleTheme}>
-      Switch to {theme === 'light' ? 'Dark' : 'Light'} Mode
+    <button onClick={toggleTheme} className='button'>
+      <img src={theme === "light" ? '/sun.svg' : '/moon.svg'} alt={theme === "light" ? "Sun" : "Moon"} />
     </button>
   );
 };

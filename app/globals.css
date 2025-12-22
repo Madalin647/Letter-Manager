@@ -1,23 +1,38 @@
 :root {
   --background: #ededed;
   --foreground: #0e0e0e;
+  --element-background: rgba(238, 248, 246, 0.663);
 }
 
 [data-theme="dark"]{
   --background: #0e0e0e;
   --foreground: #ededed;
-  button{
-    --button-primary-hover: #1a73e8;
-    --button-secondary-hover: #3c4043;
-  }
+  --element-background: rgba(23, 23, 23, 0.657);
 }
+
+.page-body{
+  margin-top: 60px;
+}
+
 button{
-  --button-primary-hover: red;
   color: var(--foreground);
 }
-button:hover{
-  background-color: var(--button-primary-hover);
+
+.button{
+  background-color: transparent;
+  color: var(--foreground);
+  border: 2px solid var(--foreground);
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+max-height: 40px ;
+font-size: 14px;
 }
+
 html,
 body {
   max-width: 100vw;
@@ -46,5 +61,37 @@ a {
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
+  }
+}
+
+.nav-bar{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: fixed;
+  height: 60px;
+  padding: 12px 20px;
+  width: 100%;
+  border-bottom: 1px solid var(--foreground);
+  background-color: var(--element-background);
+}
+.nav-spacer{
+  flex-grow: 1;
+}
+.logo{
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--foreground);
+}
+
+@media (max-width: 600px) {
+  .logo{
+    display: none;
+  }
+  .nav-spacer{
+    display: none;
+  }
+  .nav-bar{
+    justify-content: center;
   }
 }

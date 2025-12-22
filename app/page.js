@@ -1,14 +1,14 @@
-import ThemeToggle from "@/components/ThemeButton";
 import styles from "./page.module.css";
+import Main from "@/components/Main";
 
 export default function Home() {
 
 
   return (
     <div className={styles.page}>
-      <main className={styles.main}>
-        <ThemeToggle />
-      </main>
+      <Main className={styles.main}>
+        <h1>Welcome to Letter Manager</h1>
+      </Main>
     </div>
   );
 }
