@@ -5,6 +5,7 @@ export const ThemeContext = createContext();
 
 export const ThemeProvider = ({children})=>{
 const [theme,setTheme] = useState("dark");
+const [type,setType] = useState(null);
 
   useEffect(()=>{
   const savedTheme = localStorage.getItem("theme") || "light";
@@ -19,6 +20,11 @@ const toggleTheme = ()=>{
   localStorage.setItem("theme", newTheme);
   document.documentElement.setAttribute("data-theme", newTheme);
 }
+
+const resetType = ()=>{
+  setType(localStorage.getItem('auth'));
+}
+
 
 return (
   <ThemeContext.Provider value={{theme,toggleTheme}}>

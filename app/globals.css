@@ -2,12 +2,15 @@
   --background: #ededed;
   --foreground: #0e0e0e;
   --element-background: rgba(238, 248, 246, 0.663);
+  --card-background: #d8d6db;
+  --main-color:#813d9c;
 }
 
 [data-theme="dark"]{
   --background: #0e0e0e;
   --foreground: #ededed;
   --element-background: rgba(23, 23, 23, 0.657);
+  --card-background: #271a27;
 }
 
 .page-body{
@@ -31,6 +34,12 @@ align-items: center;
 justify-content: center;
 max-height: 40px ;
 font-size: 14px;
+transition: all 0.3s ease;
+}
+.button:hover{
+  border: #813d9c 2px solid;
+  color: #813d9c;
+  transition: all 0.3s ease;
 }
 
 html,
@@ -74,6 +83,8 @@ a {
   width: 100%;
   border-bottom: 1px solid var(--foreground);
   background-color: var(--element-background);
+  backdrop-filter: blur(4px);
+  z-index: 10;
 }
 .nav-spacer{
   flex-grow: 1;
@@ -94,4 +105,53 @@ a {
   .nav-bar{
     justify-content: center;
   }
+  .ad-block{
+    flex-direction: column;
+  }
+}
+
+
+.main-title{
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 60px;
+}
+
+.description-block{
+max-width:800px;
+margin: auto;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+
+.description{
+  font-size: clamp(16px, 3vw, 20px);
+  width: 60%;
+  text-align: center;
+}
+
+.advertisment-section{
+  margin-top: 10vh;
+  padding-left: 40px;
+  width: 100%;
+  min-width: max-content;
+}
+
+.ad-block{
+  height: 300px;
+  display: flex;
+  align-items: center;
+  padding-right: 4vw;
+}
+
+.ad-title{
+  font-size: clamp(12px,4vw,30px);
+  font-weight: bold;
+}
+
+.ad-image{
+  height: 100px;
 }
