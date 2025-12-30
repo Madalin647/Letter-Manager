@@ -1,7 +1,7 @@
 import { Open_Sans } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/components/ThemeContext";
-import NavBar from "@/components/NavBar";
+import { ThemeProvider } from "../components/ThemeContext";
+import NavBar from "../components/NavBar";
 
 const geistSans = Open_Sans({ subsets: ["latin"], weight: "400" });
 

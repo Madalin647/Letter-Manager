@@ -1,7 +1,7 @@
 import styles from "./page.module.css";
-import Main from "@/components/Main";
+import Main from "../components/Main";
 import {Lobster}  from "next/font/google";
-import Advertisment from "@/components/Advertisment";
+import Advertisment from "../components/Advertisment";
 
   const lobster = Lobster({ subsets: ["latin"], weight: "400" });
 

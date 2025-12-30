@@ -1,8 +1,8 @@
 "use client"
-import Main from "@/components/Main";
+import Main from "../../components/Main";
 import { useEffect,useState } from "react";
-import SignUp from "@/components/SignUp";
-import Login from "@/components/Login";
+import SignUp from "../../components/SignUp";
+import Login from "../../components/Login";
 
 
 export default function page() {
